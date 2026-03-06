@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Engineer | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="glass-nav">
+        <span class="logo">NAME<span class="dot">.</span></span>
+        
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="links">
+            <a href="#work" class="nav-item">Work</a>
+            <a href="#experience" class="nav-item">Experience</a>
+            <a href="#stack" class="nav-item">Stack</a>
+            <a href="resume.pdf" class="cta-btn">Resume</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="badge">Available for Work</div>
+            <h1>Building robust <span class="gradient-text">digital solutions</span> with code.</h1>
+            <p class="sub-headline">Full-stack developer specializing in scalable web applications and clean architecture.</p>
+        </section>
+
+        <section id="work" class="grid-section">
+            <h2 class="section-label">Featured Projects</h2>
+            <div class="work-grid">
+                <div class="work-card">
+                    <div class="card-content">
+                        <span class="tag">TypeScript</span>
+                        <h3>Enterprise SaaS Dashboard</h3>
+                        <p>Optimized data rendering by 40% using custom memoization hooks.</p>
+                        <a href="#" class="view-link">View Project →</a>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="card-content">
+                        <span class="tag">Node.js</span>
+                        <h3>Real-time API Engine</h3>
+                        <p>Architected a microservices-based API handling 10k+ requests per second.</p>
+                        <a href="#" class="view-link">View Project →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="grid-section">
+            <h2 class="section-label">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2024 — Present</div>
+                    <div class="timeline-content">
+                        <h3>Software Engineer II</h3>
+                        <span class="company">TechCorp Solutions</span>
+                        <p>Led the migration of a legacy monolithic application to React and Node.js microservices. Improved initial load times by 35%.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2022 — 2024</div>
+                    <div class="timeline-content">
+                        <h3>Frontend Developer</h3>
+                        <span class="company">Creative Digital Agency</span>
+                        <p>Developed responsive web interfaces for 15+ high-profile clients. Mentored two junior developers in modern CSS and JavaScript.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stack" class="grid-section">
+            <h2 class="section-label">Technical Arsenal</h2>
+            <div class="stack-container">
+                <div class="stack-group">
+                    <h3>Frontend</h3>
+                    <div class="stack-pills">
+                        <span>React</span> <span>TypeScript</span> <span>Next.js</span> <span>Tailwind CSS</span>
+                    </div>
+                </div>
+                <div class="stack-group">
+                    <h3>Backend</h3>
+                    <div class="stack-pills">
+                        <span>Node.js</span> <span>Express</span> <span>PostgreSQL</span> <span>Redis</span>
+                    </div>
+                </div>
+                <div class="stack-group">
+                    <h3>DevOps & Tools</h3>
+                    <div class="stack-pills">
+                        <span>Docker</span> <span>AWS (EC2, S3)</span> <span>Git</span> <span>CI/CD</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pro-footer">
+        <div class="footer-content">
+            <h2>Let's build together.</h2>
+            <a href="mailto:hello@example.com" class="email-link">hello@example.com</a>
+            <div class="social-links">
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Your Name. Crafted with code.</p>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const links = document.querySelector('.links');
+        const navItems = document.querySelectorAll('.nav-item');
+
+        // Toggle menu open/close
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            links.classList.toggle('active');
+        });
+
+        // Close menu when a link is clicked
+        navItems.forEach(item => {
+            item.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                links.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
